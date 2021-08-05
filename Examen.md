@@ -2,7 +2,7 @@
 ![inicio](https://user-images.githubusercontent.com/82201214/128342560-38578be2-12b2-4fe2-a674-13c3bc896b93.PNG)
 
 ## Maquina virtual
-![maquina](https://user-images.githubusercontent.com/82201214/128345016-d1a2873e-6bee-4c56-8374-016ec1842f50.PNG)
+![maquina](https://user-images.githubusercontent.com/82201214/128344512-0b76cd0e-12fb-4ab5-aacd-59c65c6ace52.PNG)
 
 ## Docker
 Para crear esta imagen [Adminer] simplemente copiamos esto en la terminal de nuestra maquina virtual: **docker pull adminer**
