@@ -1,1 +1,0 @@
-file:///C:/Users/MA%C3%91ANA/Documents/Examen.PNG
