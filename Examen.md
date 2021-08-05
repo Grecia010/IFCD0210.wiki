@@ -19,8 +19,8 @@ En el terminal instalamos Docker Compose y luego creamos un archivo denominado *
 ## Prestashop
 Para instalar Prestashop en nuestra maquina virtual necesitamos seguir los siguientes pasos:
 
-**1. docker pull prestashop/prestashop**
-**2. docker run -ti --name my-docker-name -e PS_DEV_MODE=false -e PS_INSTALL_AUTO=0 -p 8888:80 -d prestashop/prestashop:1.7-7.0**
+1. docker pull prestashop/prestashop
+2. docker run -ti --name my-docker-name -e PS_DEV_MODE=false -e PS_INSTALL_AUTO=0 -p 8888:80 -d prestashop/prestashop:1.7-7.0
 
 ![presta](https://user-images.githubusercontent.com/82201214/128345386-298d41cb-50ad-4f1c-a52c-f82a39245620.PNG)
 
